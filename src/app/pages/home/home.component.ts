@@ -105,14 +105,6 @@ export class HomeComponent implements OnInit, OnDestroy {
     return `https://api.whatsapp.com/send/?phone=51918663597&text=${encodeURIComponent(text)}&type=phone_number&app_absent=0`;
   }
 
-  heroMetrics = [
-    { value: '+15 años', label: 'Trayectoria en Lima, Perú' },
-    { value: '+150', label: 'Empresas y PYMES asesoradas' },
-    { value: '9 áreas', label: 'Consultoría y outsourcing integral' },
-    { value: '100%', label: 'Cumplimiento SUNAT y SUNAFIL' },
-    { value: '24h', label: 'Respuesta ejecutiva directa' }
-  ];
-
   features = [
     {
       index: '01',

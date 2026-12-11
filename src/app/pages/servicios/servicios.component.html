@@ -98,51 +98,50 @@
 <!-- VISTA 2: CATÁLOGO GENERAL DE SERVICIOS                                      -->
 <!-- ========================================================================= -->
 <ng-template #catalogView>
-  <section class="zwe-page-hero">
-    <div class="zwe-container reveal-up">
-      <span class="zwe-eyebrow">Catálogo Especializado · 9 Áreas</span>
-      <h1>
-        Soluciones diseñadas
-        <span class="zwe-serif-italic">a la medida</span>
-      </h1>
-      <p>
-        Servicios contables, tributarios, laborales, financieros y legales integrados bajo un mismo equipo consultor en Lima, Perú.
-      </p>
-    </div>
-  </section>
-
-  <section class="services-list-section">
-    <div class="zwe-container">
-      <div class="services-grid reveal-stagger">
-        <article class="service-card reveal-up" *ngFor="let s of allServices; let i = index">
-          <div class="service-card-top">
-            <span class="service-index">0{{ i + 1 }}</span>
-            <span class="service-category">{{ s.category }}</span>
-          </div>
-
-          <div class="service-card-media" *ngIf="s.image">
-            <img [src]="'/assets/images/services/cards/' + s.image"
-                 [alt]="s.title"
-                 class="service-card-img"
-                 loading="lazy">
-          </div>
-
-          <div class="service-icon-box" *ngIf="!s.image">
-            <i [class]="s.icon" aria-hidden="true"></i>
-          </div>
-
-          <div class="service-card-body">
-            <h2 class="service-card-title">{{ s.title }}</h2>
-            <p class="service-card-desc">{{ s.desc }}</p>
-          </div>
-
-          <div class="service-card-actions">
-            <a [routerLink]="'/' + s.id" (click)="selectService(s)" class="service-detail-btn">
-              <span>Ver alcance</span>
-            </a>
-          </div>
-        </article>
+  <section class="specialty-section">
+    <section class="zwe-page-hero">
+      <div class="zwe-container reveal-up">
+        <span class="zwe-eyebrow">Catálogo Especializado · 9 Áreas</span>
+        <h1>
+          Soluciones diseñadas
+          <span class="zwe-serif-italic">a la medida</span>
+        </h1>
+        <p>
+          Servicios contables, tributarios, laborales, financieros y legales integrados bajo un mismo equipo consultor en Lima, Perú.
+        </p>
       </div>
+    </section>
+
+    <div class="specialty-grid" role="list">
+      <article class="specialty-card"
+               role="listitem"
+               *ngFor="let s of allServices; let i = index">
+        <img *ngIf="s.image"
+             [src]="'/assets/images/services/cards/' + s.image"
+             [alt]="s.title"
+             class="specialty-card-bg"
+             loading="lazy">
+
+        <div class="specialty-card-top">
+          <span class="specialty-index">0{{ i + 1 }}</span>
+        </div>
+
+        <div class="specialty-card-body">
+          <span class="specialty-card-rule" aria-hidden="true"></span>
+          <h2 class="specialty-card-title">
+            <a [routerLink]="'/' + s.id"
+               (click)="selectService(s)"
+               class="specialty-card-link">
+              {{ s.title }}
+            </a>
+          </h2>
+          <p class="specialty-card-desc">{{ s.desc }}</p>
+          <span class="specialty-card-cta" aria-hidden="true">
+            <span>Ver alcance</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+        </div>
+      </article>
     </div>
   </section>
 </ng-template>

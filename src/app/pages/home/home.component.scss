@@ -233,58 +233,6 @@
   }
 }
 
-.hero-ticker-bar {
-  position: relative;
-  z-index: 2;
-  border-top: 1px solid var(--zwe-border);
-  background: rgba(255, 255, 255, 0.85);
-  backdrop-filter: blur(10px);
-}
-
-.hero-ticker-grid {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-
-  @media (max-width: 1024px) {
-    grid-template-columns: repeat(3, 1fr);
-  }
-
-  @media (max-width: 600px) {
-    grid-template-columns: 1fr 1fr;
-  }
-}
-
-.ticker-item {
-  padding: 20px 18px;
-  border-right: 1px solid var(--zwe-border);
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-
-  &:last-child {
-    border-right: none;
-  }
-
-  @media (max-width: 1024px) {
-    border-bottom: 1px solid var(--zwe-border);
-  }
-
-  .ticker-value {
-    font-size: 1.375rem;
-    font-weight: 800;
-    color: var(--zwe-navy);
-    letter-spacing: -0.02em;
-    line-height: 1.2;
-  }
-
-  .ticker-label {
-    font-family: var(--font-mono);
-    font-size: 0.72rem;
-    color: var(--zwe-ink-subtle);
-    line-height: 1.35;
-  }
-}
-
 // =============================================================================
 // SHARED SECTION HEADERS
 // =============================================================================

@@ -301,12 +301,12 @@ a {
 // Unified Inner Page Architectural Hero Banner
 .zwe-page-hero {
   position: relative;
-  background-color: var(--zwe-paper);
+  background-color: var(--zwe-navy);
   background-image:
-    linear-gradient(to right, rgba(5, 26, 87, 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(5, 26, 87, 0.045) 1px, transparent 1px);
+    linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
   background-size: 56px 56px;
-  border-bottom: 1px solid var(--zwe-border);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
   padding: clamp(3.5rem, 6vw, 5.5rem) 0 clamp(3rem, 5vw, 4.5rem);
   overflow: hidden;
 
@@ -314,7 +314,7 @@ a {
     content: '';
     position: absolute;
     inset: 0;
-    background: radial-gradient(circle at 85% 15%, rgba(252, 187, 7, 0.10), transparent 45%);
+    background: radial-gradient(circle at 85% 15%, rgba(252, 187, 7, 0.12), transparent 45%);
     pointer-events: none;
   }
 
@@ -324,6 +324,7 @@ a {
   }
 
   .zwe-eyebrow {
+    color: rgba(255, 255, 255, 0.72);
     margin-bottom: 18px;
   }
 
@@ -332,15 +333,19 @@ a {
     font-weight: 800;
     line-height: 1.06;
     letter-spacing: -0.03em;
-    color: var(--zwe-ink);
+    color: #ffffff;
     margin: 0 0 18px;
     max-width: 18ch;
+  }
+
+  .zwe-serif-italic {
+    color: var(--zwe-gold);
   }
 
   p {
     font-size: clamp(1rem, 1.4vw, 1.1875rem);
     line-height: 1.65;
-    color: var(--zwe-ink-muted);
+    color: rgba(255, 255, 255, 0.78);
     max-width: 62ch;
     margin: 0;
   }
